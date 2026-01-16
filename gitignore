@@ -1,0 +1,24 @@
+# Bỏ qua thư viện nặng
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Bỏ qua file môi trường (Mật khẩu DB, API Key...)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Bỏ qua file build
+dist/
+build/
+.expo/
+web-build/
+
+# Bỏ qua file hệ thống
+.DS_Store
+Thumbs.db
+
+# Bỏ qua dữ liệu Docker (nếu có thư mục này)
+postgres_data/
